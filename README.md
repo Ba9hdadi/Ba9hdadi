@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Mahmoud 👋
+# Hi, I'm Mahmoud Baghdadi 👋
 
 ### Data Analyst | Python • SQL • Excel • Power BI
 
